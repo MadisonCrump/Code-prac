@@ -4,7 +4,7 @@ hello_func <- function() {
 
 hello_func()
 
-_________
+######
 #Number example
 
 num_fun <- function(input){
@@ -13,7 +13,7 @@ num_fun <- function(input){
   
 }
 num_fun
-_________
+#######
 #Return info functions
 
 # Function that prompts the user for their name and prints a greeting
